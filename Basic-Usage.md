@@ -1,3 +1,5 @@
+This example assumes there is an folder at wwwroot\images\sprite-images\ that contains two images called image-1.png and image-2.png.
+
 ## Create a sprite ##
 
 In the controller, add a using reference.
@@ -24,6 +26,7 @@ In the HTML header, reference the generated CSS file.
 
     <link href="~/css/sprite.css" rel="stylesheet" />
 
-In the HTML body, add a spriteimg element
+In the HTML body, add spriteimg elements
 
-    <spriteimg sprite-image-id="image-1" />
+    <spriteimg sprite-image-id="image-1.png" />
+    <spriteimg sprite-image-id="image-2.png" />
