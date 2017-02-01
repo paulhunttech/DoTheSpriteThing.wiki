@@ -1,3 +1,7 @@
+# 1.0.3 #
+
+- **Change**: Full stops in the name of the file are replaced with dashes when used as the image ID.
+
 # 1.0.2 #
 
 - **Change**: The name of the file is used as the image ID when creating a sprite from a folder. Previously the full file path was used.
