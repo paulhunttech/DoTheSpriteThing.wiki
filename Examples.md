@@ -1,1 +1,1 @@
-- [Basic usage](https://github.com/woodburysoft/DoTheSpriteThing/wiki/Basic-Usage)
+- [Create a sprite and render image from a folder source](https://github.com/woodburysoft/DoTheSpriteThing/wiki/Basic-Usage)
