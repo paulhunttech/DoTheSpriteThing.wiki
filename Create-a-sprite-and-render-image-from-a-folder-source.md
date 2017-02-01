@@ -1,6 +1,6 @@
 This example assumes there is an folder at wwwroot\images\sprite-images\ that contains two images called image-1.png and image-2.png.
 
-## Create a sprite ##
+## Create the sprite ##
 
 In the controller, add a using reference.
 
@@ -16,7 +16,7 @@ In the controller action, create the sprite.
             "/images/sprite.png", 
             @"C:\Website\wwwroot\css\sprite.css"));
 
-## Render an image ##
+## Render the images ##
 
 In the view, register the tag helper.
 
