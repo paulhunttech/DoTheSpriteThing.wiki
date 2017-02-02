@@ -1,3 +1,7 @@
+# 2.0.1 #
+
+- **Fix**: Image positions in CSS were calculated incorrectly there were images with null data.
+
 # 2.0.0 #
 
 - **Change**: Added parameter to CreateSprite that specifies the filename of an image to use when the image data is null.
