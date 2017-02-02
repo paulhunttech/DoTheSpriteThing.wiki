@@ -1,3 +1,7 @@
+# 2.0.0 #
+
+- **Change**: Added parameter to CreateSprite that specifies the filename of an image to use when the image data is null.
+
 # 1.0.3 #
 
 - **Change**: Full stops in the name of the file are replaced with dashes when used as the image ID.
