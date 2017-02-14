@@ -1,3 +1,11 @@
+# 2.1.1 #
+
+- **Change**: Improved efficency of sprite creation. Thanks to [dlemstra](https://github.com/dlemstra) for the tip.
+
+# 2.1.0 #
+
+- **Change**: Added quality option sprite settings.
+
 # 2.0.1 #
 
 - **Fix**: Image positions in CSS were calculated incorrectly there were images with null data.
