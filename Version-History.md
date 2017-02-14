@@ -1,3 +1,8 @@
+# 3.0.0 #
+
+- **Change**: Size can now be set for each image.
+- **Change**: A "no image found" image can now be set for each image.
+
 # 2.1.1 #
 
 - **Change**: Improved efficency of sprite creation. Thanks to [dlemstra](https://github.com/dlemstra) for the tip.
