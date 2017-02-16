@@ -1,3 +1,7 @@
+# 4.1.0 #
+
+- **Change**: Placeholder image changed.
+
 # 4.0.0 #
 
 - **Change**: Placeholder images are now supplied in a separate list.
