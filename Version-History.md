@@ -1,7 +1,12 @@
+# 4.0.0 #
+
+- **Change**: Placeholder images are now supplied in a separate list.
+- **Change**: Placeholder image is now displayed if an image does not exist on disk.
+
 # 3.0.0 #
 
 - **Change**: Size can now be set for each image.
-- **Change**: A "no image found" image can now be set for each image.
+- **Change**: A placeholder image can now be set for each image.
 
 # 2.1.1 #
 
