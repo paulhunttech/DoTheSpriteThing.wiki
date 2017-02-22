@@ -1,5 +1,3 @@
-## Render an image ##
-
 In the view, register the tag helper.
 
     @addTagHelper *, DoTheSpriteThing
