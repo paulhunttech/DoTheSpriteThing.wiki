@@ -1,1 +1,2 @@
-- [Create a sprite and render images from a folder source](https://github.com/woodburysoft/DoTheSpriteThing/wiki/Create-a-sprite-and-render-image-from-a-folder-source)
+* [Create a sprite and render images from a folder source](https://github.com/woodburysoft/DoTheSpriteThing/wiki/Create-a-sprite-and-render-image-from-a-folder-source)
+* [Create a sprite and render images from a list of byte arrays](https://github.com/woodburysoft/DoTheSpriteThing/wiki/Create-a-sprite-and-render-images-from-a-list-of-byte-arrays)
