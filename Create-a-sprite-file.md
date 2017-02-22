@@ -1,4 +1,4 @@
-_This example assumes there is an folder at C:\Website\wwwroot\images\ that contains an image file called image1.png_
+_This example assumes there is an folder at C:\Website\wwwroot\images\ that contains an image file called image1.png and a function called GetImageByteArray that returns a byte array representation of an image._
 
 Add a using reference to a class.
 
