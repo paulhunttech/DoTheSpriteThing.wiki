@@ -1,7 +1,6 @@
 ## Create a sprite ##
 
-* [From a list of files on disk](https://github.com/woodburysoft/DoTheSpriteThing/wiki/Create-a-sprite-from-a-list-of-files-on-disk)
-* [From a list of byte arrays](https://github.com/woodburysoft/DoTheSpriteThing/wiki/Create-a-sprite-from-a-list-of-byte-arrays)
+* [Example](https://github.com/woodburysoft/DoTheSpriteThing/wiki/Create-a-sprite-file)
 
 ## Render an image ##
 
