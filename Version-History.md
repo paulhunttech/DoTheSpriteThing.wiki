@@ -1,3 +1,7 @@
+# 4.1.1 #
+
+- **Change**: LGPL licence added to NuGet package.
+
 # 4.1.0 #
 
 - **Change**: Placeholder image changed.
