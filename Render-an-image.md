@@ -8,5 +8,5 @@ In the HTML header, reference the generated CSS file.
 
 In the HTML body, add spriteimg elements
 
-    <spriteimg sprite-image-id="image-1-png" />
-    <spriteimg sprite-image-id="image-2-png" />
+    <spriteimg sprite-image-id="image1-png" />
+    <spriteimg sprite-image-id="image2-png" />
