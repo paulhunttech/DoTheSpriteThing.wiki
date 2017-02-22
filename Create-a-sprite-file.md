@@ -18,9 +18,7 @@ Generate the sprite.
     spriteManager.CreateSprite(
         images,
         new SpriteSettings(
-            @"C:\Website\wwwroot\images\sprites\sprite.png", 
-            new SpriteSettings(
-                @"C:\Website\wwwroot\images\sprites\sprite.png", 
-                "/images/sprites/sprite.png", 
-                @"C:\Website\wwwroot\css\sprite.css")
+            @"C:\Website\wwwroot\images\sprites\sprite.png",             
+            "/images/sprites/sprite.png", 
+            @"C:\Website\wwwroot\css\sprite.css")
     );
