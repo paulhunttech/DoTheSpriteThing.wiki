@@ -1,7 +1,5 @@
 This example assumes there is an folder at wwwroot\images\sprite-images\ that contains two images called image-1.png and image-2.png.
 
-## Create the sprite ##
-
 In the controller, add a using reference.
 
     using DoTheSpriteThing;
