@@ -1,13 +1,15 @@
-In the controller, add a using reference.
+Add a using reference to a class.
 
     using DoTheSpriteThing;
 
-In the controller action, create the sprite.
+Create the list of images to include in the sprite.
 
     IReadOnlyCollection<IImage> images = new List<IImage>
     {
         new ByteArrayImage("a", System.IO.File.ReadAllBytes(@"C:\Website\wwwroot\images\image.png"),    
     };
+
+Generate the sprite.
 
     var spriteManager = new SpriteManager();
     spriteManager.CreateSprite(
