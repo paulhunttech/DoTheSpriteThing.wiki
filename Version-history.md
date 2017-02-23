@@ -1,3 +1,7 @@
+## 4.2.0 ##
+
+- **Enhancement**: A hover image can be specified for each image in the sprite, including placeholders.
+
 ## 4.1.1 ##
 
 - **Change**: LGPL licence added to NuGet package.
@@ -8,13 +12,13 @@
 
 ## 4.0.0 ##
 
-- **Change**: Placeholder images are now supplied in a separate list.
-- **Change**: Placeholder image is now displayed if an image does not exist on disk.
+- **Enhancement**: Placeholder images are now supplied in a separate list.
+- **Enhancement**: Placeholder image is now displayed if an image does not exist on disk.
 
 ## 3.0.0 ##
 
-- **Change**: Size can now be set for each image.
-- **Change**: A placeholder image can now be set for each image.
+- **Enhancement**: Size can now be set for each image.
+- **Enhancement**: A placeholder image can now be set for each image.
 
 ## 2.1.1 ##
 
@@ -22,7 +26,7 @@
 
 ## 2.1.0 ##
 
-- **Change**: Added quality option sprite settings.
+- **Enhancement**: Added quality option sprite settings.
 
 ## 2.0.1 ##
 
@@ -30,7 +34,7 @@
 
 ## 2.0.0 ##
 
-- **Change**: Added parameter to CreateSprite that specifies the filename of an image to use when the image data is null.
+- **Enhancement**: Added parameter to CreateSprite that specifies the filename of an image to use when the image data is null.
 
 ## 1.0.3 ##
 
