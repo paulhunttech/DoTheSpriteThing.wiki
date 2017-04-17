@@ -1,3 +1,7 @@
+## 5.0.0 ##
+
+- **Enhancement**: An image quality can be specified for each image in the sprite. This is a breaking change because previously image quality was forced to 75% but now it is set to 100% unless a specific value is set.
+
 ## 4.2.0 ##
 
 - **Enhancement**: A hover image can be specified for each image in the sprite, including placeholders.
